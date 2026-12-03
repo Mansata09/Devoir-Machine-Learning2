@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Tests Python') {
             steps {
-                bat '"C:\\Users\\Fatou Ndiaye\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe" -m pytest -v'
+                bat '"C:/Users/Fatou Ndiaye/AppData/Local/Programs/Python/Python311/python.exe" -m pytest -v'
             }
         }
 
