@@ -2,10 +2,9 @@ pipeline {
     agent any
 
     stages {
-
         stage('Tests Python') {
             steps {
-                bat 'python -m pytest -v'
+                bat '"C:\Users\Fatou Ndiaye\AppData\Local\Microsoft\WindowsApps\python.exe" -m pytest -v'
             }
         }
 
@@ -14,6 +13,5 @@ pipeline {
                 bat 'docker build -t mon-projet-ml .'
             }
         }
-
     }
 }
